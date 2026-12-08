@@ -1,145 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#200039">
   <meta name="robots" content="index,follow">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp" crossorigin="anonymous">
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-  <link rel="stylesheet" href="../style/css/style.css" />
-  <link rel="icon" href="./../svg/iconAN.ico">
-  <!-- Primary Meta Tags -->
-  <title>Web Services in Programing, Video Editing, Web Design and motion graphics</title>
-  <meta name="title" content="Web Services in Programing, Video Editing, Web Design and motion graphics">
-  <meta name="description" content="Dynamic Solutions for web services in Javascript, HTML5, After Effects, Motions Graphics for social media: Facebook, Instagram, Twitter">
+  <title>About Ale Naranjo | JavaScript, React, HTML5, CSS3 &amp; Video Editing</title>
+  <meta name="description" content="Learn about Ale Naranjo, a frontend developer working with JavaScript, React, Python, HTML5, CSS3, Sass, After Effects and Premiere Pro.">
 
-  <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://metatags.io/">
-  <meta property="og:title" content="Web Services in Programing, Video Editing, Web Design and motion graphics">
-  <meta property="og:description" content="Dynamic Solutions for web services in Javascript, HTML5, After Effects, Motions Graphics for social media: Facebook, Instagram, Twitter">
-  <meta property="og:image" content="https://metatags.io/assets/meta-tags-16a33a6a8531e519cc0936fbba0ad904e52d35f34a46c97a2c9f6f7dd7d336f2.png">
+  <meta property="og:title" content="About Ale Naranjo | JavaScript, React, HTML5, CSS3 &amp; Video Editing">
+  <meta property="og:description" content="Learn about Ale Naranjo, a frontend developer working with JavaScript, React, Python, HTML5, CSS3, Sass, After Effects and Premiere Pro.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="About Ale Naranjo | JavaScript, React, HTML5, CSS3 &amp; Video Editing">
+  <meta name="twitter:description" content="Learn about Ale Naranjo, a frontend developer working with JavaScript, React, Python, HTML5, CSS3, Sass, After Effects and Premiere Pro.">
 
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://metatags.io/">
-  <meta property="twitter:title" content="Web Services in Programing, Video Editing, Web Design and motion graphics">
-  <meta property="twitter:description" content="Dynamic Solutions for web services in Javascript, HTML5, After Effects, Motions Graphics for social media: Facebook, Instagram, Twitter">
-  <meta property="twitter:image" content="https://metatags.io/assets/meta-tags-16a33a6a8531e519cc0936fbba0ad904e52d35f34a46c97a2c9f6f7dd7d336f2.png">
+  <link rel="icon" href="../svg/iconAN.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="../js/main.js" defer></script>
 </head>
-
 <body>
-  <header>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-      <div class="container-fluid">
-        <div class="logo"></div>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-          <div class="navbar-nav">
-            <a class="nav-link" aria-current="page" href="../index.html">Home</a>
-            <a class="nav-link" href="about_us.html">About us</a>
-            <a class="nav-link" href="services.html">Services</a>
-            <a class="nav-link" href="contact_us.html">Contact us</a>
-            <a class="nav-link" href="projects.html">Projects</a>
-          </div>
-        </div>
-      </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="../index.html" aria-label="Ale Naranjo — home">
+        <img src="../svg/logo.svg" alt="" width="52" height="52">
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link" href="../index.html">Home</a></li>
+          <li><a class="nav__link" href="about_us.html" aria-current="page">About us</a></li>
+          <li><a class="nav__link" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="contact_us.html">Contact us</a></li>
+          <li><a class="nav__link" href="projects.html">Projects</a></li>
+      </ul>
     </nav>
   </header>
 
-  <main id="main_about_us" data-aos="fade-in" data-aos-duration="1000"  data-aos-delay="250">
-    <section class="about_us_container">
-      <figure data-aos="fade-up" data-aos-duration="1000" data-aos-delay="450" class="astronaut2">
-        <div class="astronaut_about_us"></div>
-        <p>
-          I can create innovative and dynamic web solutions that are tailored to meet the unique needs of our clients. From crafting engaging user interfaces to building seamless interactive experiences, we harness the power of these advanced technologies to deliver exceptional results. Trust us to bring your vision to life with our mastery of JavaScript, React, HTML5, CSS3, and video editing.
-        </p>
-      </figure>
-      <article class="article2">
-        <h1 class="headline_about_us">Tooling</h1>
-        <div id="tooling_container">
-          <div class="wrapper">
-            <div class="app1">
-              <p>Javascript</p>
-            </div>
-
-            <div class="app2">
-              <p>React</p>
-            </div>
-
-            <div class="app3">
-              <p>Python</p>
-            </div>
-
-            <div class="app4">
-              <p>HTML5</p>
-            </div>
-
-            <div class="app5">
-              <p>CSS3</p>
-            </div>
-
-            <div class="app6">
-              <p>Sass</p>
-            </div>
-
-            <div class="app7">
-              <p>Booststrap</p>
-            </div>
-
-            <div class="app8">
-              <p>Photoshop</p>
-            </div>
-
-            <div class="app9">
-              <p>Illustrator</p>
-            </div>
-
-            <div class="app10">
-              <p>Figma</p>
-            </div>
-
-            <div class="column app11">
-              <p>After Effects</p>
-            </div>
-
-            <div class="column app12">
-              <p>Premiere Pro</p>
-            </div>
-          </div>
-
+  <main id="main">
+    <div class="about container">
+      <section class="about__intro reveal">
+        <img class="art" src="../svg/astronaut_about_us.svg" alt="Illustration of an astronaut with a laptop" width="280" height="280">
+        <div>
+          <h1 class="page-title">About me</h1>
+          <p>
+            I create innovative, dynamic web solutions tailored to the unique needs of each client.
+            From engaging user interfaces to seamless interactive experiences, I deliver exceptional
+            results with JavaScript, React, HTML5, CSS3 and video editing. Let me bring your vision to life.
+          </p>
         </div>
-      </article>
+      </section>
 
-    </section>
+      <section class="reveal" aria-labelledby="tooling-title">
+        <h2 class="page-title" id="tooling-title">Tooling</h2>
+        <div class="glass">
+          <ul class="tools">
+          <li class="tool"><img src="../svg/js_logo.svg" alt="" width="40" height="40" loading="lazy"><span>JavaScript</span></li>
+          <li class="tool"><img src="../svg/react_logo.svg" alt="" width="40" height="40" loading="lazy"><span>React</span></li>
+          <li class="tool"><img src="../svg/py_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Python</span></li>
+          <li class="tool"><img src="../svg/html5_logo.svg" alt="" width="40" height="40" loading="lazy"><span>HTML5</span></li>
+          <li class="tool"><img src="../svg/css_logo.svg" alt="" width="40" height="40" loading="lazy"><span>CSS3</span></li>
+          <li class="tool"><img src="../svg/sass_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Sass</span></li>
+          <li class="tool"><img src="../svg/bs_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Bootstrap</span></li>
+          <li class="tool"><img src="../svg/ps_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Photoshop</span></li>
+          <li class="tool"><img src="../svg/ai_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Illustrator</span></li>
+          <li class="tool"><img src="../svg/fi_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Figma</span></li>
+          <li class="tool"><img src="../svg/ae_logo.svg" alt="" width="40" height="40" loading="lazy"><span>After Effects</span></li>
+          <li class="tool"><img src="../svg/pr_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Premiere Pro</span></li>
+          </ul>
+        </div>
+      </section>
+    </div>
   </main>
 
-  <footer id="footer">
-    <ul id="social">
-      <li class="fb"><a href="https://www.facebook.com/orangeanc/" target="_blank"><div></div></a></li>
-      <li class="in"><a href="https://www.linkedin.com/in/alenaranjo/" target="_blank"><div></div></a></li>
-      <li class="wp"><a href="https://wa.me/50686215791" target="_blank"><div></div></a></li>
-      <li class="ig"><a href="https://www.instagram.com/orange.ale/" target="_blank"><div></div></a></li>
-    </ul>
-
-    <ul id="nav_footer">
-      <li class="active"><a href="../index.html">Home</a></li>
-      <li class="active"> <a href="about_us.html">About us</a></li>
-      <li class="active"><a href="services.html">Services</a></li>
-      <li class="active"><a href="contact_us.html">Contact us</a></li>
-      <li class="active"><a href="projects.html">Projects</a></li>
-    </ul>
-    <p>©2023 Ale Naranjo | All Rights Reserved</p>
+  <footer class="site-footer">
+    <div class="social">
+      <a href="https://www.facebook.com/orangeanc/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="../svg/fb.svg" alt="" width="35" height="35"></a>
+      <a href="https://www.linkedin.com/in/alenaranjo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="../svg/in.svg" alt="" width="35" height="35"></a>
+      <a href="https://wa.me/50686215791" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><img src="../svg/wp.svg" alt="" width="35" height="35"></a>
+      <a href="https://www.instagram.com/orange.ale/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="../svg/ig.svg" alt="" width="35" height="35"></a>
+    </div>
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="../index.html">Home</a>
+      <a href="about_us.html">About us</a>
+      <a href="services.html">Services</a>
+      <a href="contact_us.html">Contact us</a>
+      <a href="projects.html">Projects</a>
+    </nav>
+    <p>&copy;<span data-year>2026</span> Ale Naranjo | All Rights Reserved</p>
   </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/js/bootstrap.bundle.min.js" integrity="sha384-qKXV1j0HvMUeCBQ+QVp7JcfGl760yU08IQ+GpUo5hlbpg51QRiuqHAJz8+BrxE/N" crossorigin="anonymous"></script>
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>
-    AOS.init({ delay: 12,});
-  </script>
 </body>
 </html>

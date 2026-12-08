@@ -1,98 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#200039">
   <meta name="robots" content="index,follow">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp" crossorigin="anonymous">
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-  <link rel="stylesheet" href="./style/css/style.css" />
-  <link rel="icon" href="./svg/iconAN.ico">
-  <!-- Primary Meta Tags -->
-  <title>Web development at a very comfortable price with high standard practices
-  </title>
-  <meta name="title" content="Web development at a very comfortable price with high standard practices
-  ">
-  <meta name="description" content="Web Services, video editing and programing at a very comfortable price with high standard practices">
+  <title>Ale Naranjo | Frontend Engineer — Web Development, Video &amp; Motion Graphics</title>
+  <meta name="description" content="Frontend engineer building fast, responsive websites, video edits and motion graphics at a comfortable price with high-standard practices.">
 
-  <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://metatags.io/">
-  <meta property="og:title" content="Web development at a very comfortable price with high standard practices
-  ">
-  <meta property="og:description" content="Web Services, video editing and programing at a very comfortable price with high standard practices">
-  <meta property="og:image" content="https://metatags.io/assets/meta-tags-16a33a6a8531e519cc0936fbba0ad904e52d35f34a46c97a2c9f6f7dd7d336f2.png">
+  <meta property="og:title" content="Ale Naranjo | Frontend Engineer — Web Development, Video &amp; Motion Graphics">
+  <meta property="og:description" content="Frontend engineer building fast, responsive websites, video edits and motion graphics at a comfortable price with high-standard practices.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Ale Naranjo | Frontend Engineer — Web Development, Video &amp; Motion Graphics">
+  <meta name="twitter:description" content="Frontend engineer building fast, responsive websites, video edits and motion graphics at a comfortable price with high-standard practices.">
 
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://metatags.io/">
-  <meta property="twitter:title" content="Web development at a very comfortable price with high standard practices
-  ">
-  <meta property="twitter:description" content="Web Services, video editing and programing at a very comfortable price with high standard practices">
-  <meta property="twitter:image" content="https://metatags.io/assets/meta-tags-16a33a6a8531e519cc0936fbba0ad904e52d35f34a46c97a2c9f6f7dd7d336f2.png">
+  <link rel="icon" href="svg/iconAN.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/main.js" defer></script>
 </head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<body >
-  <header>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-      <div class="container-fluid">
-        <div class="logo"></div>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-          <div class="navbar-nav">
-            <a class="nav-link" aria-current="page" href="index.html">Home</a>
-            <a class="nav-link" href="./pages/about_us.html">About us</a>
-            <a class="nav-link" href="./pages/services.html">Services</a>
-            <a class="nav-link" href="./pages/contact_us.html">Contact us</a>
-            <a class="nav-link" href="./pages/projects.html">Projects</a>
-          </div>
-        </div>
-      </div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="index.html" aria-label="Ale Naranjo — home">
+        <img src="svg/logo.svg" alt="" width="52" height="52">
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav__link" href="pages/about_us.html">About us</a></li>
+          <li><a class="nav__link" href="pages/services.html">Services</a></li>
+          <li><a class="nav__link" href="pages/contact_us.html">Contact us</a></li>
+          <li><a class="nav__link" href="pages/projects.html">Projects</a></li>
+      </ul>
     </nav>
   </header>
 
-  <main id="main_index">
-    <section id="home_section">
-      <article data-aos="zoom-out-up" data-aos-duration="800" class="article1">
-        <h1 class="headline1_index">A Frontend<br>Engineer.</h1>
-        <h2>I Help Startups Launch And<br>Grow Their Products</h2>
+  <main id="main">
+    <section class="hero container">
+      <div class="hero__text reveal">
+        <p class="hero__eyebrow">Hi, I'm Ale Naranjo</p>
+        <h1>A Frontend<br>Engineer.</h1>
+        <h2>I help startups launch and<br>grow their products</h2>
         <p>
-          I am a Frontend engineer with more than four years of experience. recognized as a practical and effective developer, experienced in leading cross-functional teams in a time-pressured setting to complete projects on schedule and within budget.
+          I am a Frontend engineer with more than four years of experience, recognized as a practical
+          and effective developer, experienced in leading cross-functional teams in a time-pressured
+          setting to complete projects on schedule and within budget.
         </p>
-        <span><a class="nav-link" href="./pages/about_us.html">...see more!</a></span>
-      </article>
-      <figure data-aos="zoom-out-down" data-aos-duration="800"  data-aos-delay="150" class="astronaut1">
-        <div class="astronaut_index"></div>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="pages/projects.html">See my work</a>
+          <a class="btn btn--ghost" href="pages/about_us.html">About me</a>
+        </div>
+      </div>
+      <figure class="hero__art reveal">
+        <img class="art" src="svg/astraunat_index.svg" alt="Illustration of an astronaut floating in space" width="400" height="413" fetchpriority="high">
       </figure>
     </section>
   </main>
 
-  <footer id="footer">
-      <ul id="social">
-        <li class="fb"><a href="https://www.facebook.com/orangeanc/" target="_blank"><div></div></a></li>
-        <li class="in"><a href="https://www.linkedin.com/in/alenaranjo/" target="_blank"><div></div></a></li>
-        <li class="wp"><a href="https://wa.me/50686215791" target="_blank"><div></div></a></li>
-        <li class="ig"><a href="https://www.instagram.com/orange.ale/" target="_blank"><div></div></a></li>
-      </ul>
-
-      <ul id="nav_footer">
-        <li class="active"><a href="index.html">Home</a></li>
-        <li class="active"> <a href="./pages/about_us.html">About us</a></li>
-        <li class="active"><a href="./pages/services.html">Services</a></li>
-        <li class="active"><a href="./pages/contact_us.html">Contact us</a></li>
-        <li class="active"><a href="./pages/projects.html">Projects</a></li>
-      </ul>
-    <p>©2023 Ale Naranjo | All Rights Reserved</p>
+  <footer class="site-footer">
+    <div class="social">
+      <a href="https://www.facebook.com/orangeanc/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="svg/fb.svg" alt="" width="35" height="35"></a>
+      <a href="https://www.linkedin.com/in/alenaranjo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="svg/in.svg" alt="" width="35" height="35"></a>
+      <a href="https://wa.me/50686215791" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><img src="svg/wp.svg" alt="" width="35" height="35"></a>
+      <a href="https://www.instagram.com/orange.ale/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="svg/ig.svg" alt="" width="35" height="35"></a>
+    </div>
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="pages/about_us.html">About us</a>
+      <a href="pages/services.html">Services</a>
+      <a href="pages/contact_us.html">Contact us</a>
+      <a href="pages/projects.html">Projects</a>
+    </nav>
+    <p>&copy;<span data-year>2026</span> Ale Naranjo | All Rights Reserved</p>
   </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/js/bootstrap.bundle.min.js" integrity="sha384-qKXV1j0HvMUeCBQ+QVp7JcfGl760yU08IQ+GpUo5hlbpg51QRiuqHAJz8+BrxE/N" crossorigin="anonymous"></script>
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>
-    AOS.init({ delay: 12,});
-  </script>
 </body>
 </html>
