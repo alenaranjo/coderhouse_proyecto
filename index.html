@@ -3,84 +3,537 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#200039">
-  <meta name="robots" content="index,follow">
-  <title>Ale Naranjo | Frontend Engineer — Web Development, Video &amp; Motion Graphics</title>
-  <meta name="description" content="Frontend engineer building fast, responsive websites, video edits and motion graphics at a comfortable price with high-standard practices.">
-
+  <meta name="theme-color" content="#04050d">
+  <title>Alejandro Naranjo | Lead Creative Engineer &amp; Motion Technologist</title>
+  <meta name="description" content="Lead Creative Engineer with 15+ years bridging front-end engineering, motion design and dynamic creative (DCO) for global brands. JavaScript, GSAP, Google Studio, After Effects, Blender.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ale Naranjo | Frontend Engineer — Web Development, Video &amp; Motion Graphics">
-  <meta property="og:description" content="Frontend engineer building fast, responsive websites, video edits and motion graphics at a comfortable price with high-standard practices.">
+  <meta property="og:title" content="Alejandro Naranjo | Lead Creative Engineer &amp; Motion Technologist">
+  <meta property="og:description" content="Ideas into real solutions: front-end engineering, DCO systems, motion design and 3D for global brands.">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Ale Naranjo | Frontend Engineer — Web Development, Video &amp; Motion Graphics">
-  <meta name="twitter:description" content="Frontend engineer building fast, responsive websites, video edits and motion graphics at a comfortable price with high-standard practices.">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Alejandro Naranjo","jobTitle":"Lead Creative Engineer & Motion Technologist","address":{"@type":"PostalAddress","addressCountry":"CR"},"sameAs":["https://www.linkedin.com/in/alenaranjo/"]}
+  </script>
 
-  <link rel="icon" href="svg/iconAN.ico">
+  <link rel="icon" href="assets/logos/iconAN.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero-portrait.webp" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/main.css">
   <script>document.documentElement.classList.add("js");</script>
-  <script src="js/main.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
 
-  <header class="site-header">
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
     <nav class="nav container" aria-label="Main">
-      <a class="brand" href="index.html" aria-label="Ale Naranjo — home">
-        <img src="svg/logo.svg" alt="" width="52" height="52">
+      <a class="brand" href="#home" aria-label="Alejandro Naranjo — back to top">
+        <img src="assets/logos/logo-an.png" alt="" width="64" height="42">
       </a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav__list" id="nav-list">
-          <li><a class="nav__link" href="index.html" aria-current="page">Home</a></li>
-          <li><a class="nav__link" href="pages/about_us.html">About us</a></li>
-          <li><a class="nav__link" href="pages/services.html">Services</a></li>
-          <li><a class="nav__link" href="pages/contact_us.html">Contact us</a></li>
-          <li><a class="nav__link" href="pages/projects.html">Projects</a></li>
+        <li><a class="nav__link" href="#home">Home</a></li>
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#work">Work</a></li>
+        <li><a class="nav__link" href="#lab">Lab</a></li>
+        <li><a class="nav__link" href="#skills">Skills</a></li>
+        <li><a class="nav__link" href="#experience">Experience</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+        <li class="nav__cta-item"><a class="btn btn--outline btn--sm magnetic" href="#contact">Let&rsquo;s connect <span aria-hidden="true">&rarr;</span></a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero container">
-      <div class="hero__text reveal">
-        <p class="hero__eyebrow">Hi, I'm Ale Naranjo</p>
-        <h1>A Frontend<br>Engineer.</h1>
-        <h2>I help startups launch and<br>grow their products</h2>
-        <p>
-          I am a Frontend engineer with more than four years of experience, recognized as a practical
-          and effective developer, experienced in leading cross-functional teams in a time-pressured
-          setting to complete projects on schedule and within budget.
-        </p>
-        <div class="hero__cta">
-          <a class="btn btn--primary" href="pages/projects.html">See my work</a>
-          <a class="btn btn--ghost" href="pages/about_us.html">About me</a>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" data-section>
+      <canvas class="stars" aria-hidden="true"></canvas>
+      <div class="hero__inner container">
+        <div class="hero__text">
+          <p class="eyebrow eyebrow--line hero__eyebrow">Creative Engineer &middot; Motion Technologist</p>
+          <h1 class="hero__title" aria-label="Ideas into real solutions">
+            <span class="line"><span style="--i:0">Ideas</span> <span class="grad" style="--i:1">into</span></span>
+            <span class="line"><span style="--i:2">Real</span> <span style="--i:3">Solutions</span></span>
+          </h1>
+          <p class="hero__lead">
+            Lead Creative Engineer with 15+ years bridging front-end engineering, motion design and
+            dynamic creative (DCO) ecosystems &mdash; hands-on in JavaScript, GSAP and Flashtalking,
+            backed by technical leadership.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--light magnetic" href="#work">Explore work <span aria-hidden="true">&rarr;</span></a>
+            <button class="btn btn--ghost magnetic" type="button" data-open-reel>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              Watch showreel
+            </button>
+          </div>
+        </div>
+
+        <div class="hero__art" aria-hidden="false">
+          <div class="orbit orbit--1"><i class="planet planet--a"></i></div>
+          <div class="orbit orbit--2"><i class="planet planet--b"></i></div>
+          <img class="hero__photo" src="assets/img/hero-portrait.webp" alt="Portrait of Alejandro Naranjo in front of a glowing moon and mountains" width="1024" height="1024" fetchpriority="high" data-depth="14">
+        </div>
+
+        <ul class="hero__tags" aria-hidden="true">
+          <li>Code</li><li>Design</li><li>Create</li><li>Explore</li>
+        </ul>
+      </div>
+
+      <div class="stats container">
+        <ul class="stats__list">
+          <li class="stat reveal" style="--d:0s">
+            <span class="stat__num"><b data-count="15">0</b>+</span>
+            <span class="stat__label">Years of experience<br>in digital</span>
+          </li>
+          <li class="stat reveal" style="--d:.08s">
+            <span class="stat__num">+<b data-count="22">0</b>%</span>
+            <span class="stat__label">Click-through lift vs. static<br>creatives &middot; Whirlpool</span>
+          </li>
+          <li class="stat reveal" style="--d:.16s">
+            <span class="stat__num">+<b data-count="30">0</b>%</span>
+            <span class="stat__label">Enrollment boost in month one<br>&middot; Platform AE</span>
+          </li>
+          <li class="stat reveal" style="--d:.24s">
+            <span class="stat__num"><b data-count="3">0</b></span>
+            <span class="stat__label">Disciplines in one person<br>Code &middot; Motion &middot; 3D</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ BRANDS ============ -->
+    <section class="brands" aria-label="Brands I have worked with">
+      <p class="eyebrow eyebrow--center">Brands I&rsquo;ve built work for</p>
+      <div class="marquee">
+        <ul class="marquee__track">
+          <li>Jeep</li><li>Dodge</li><li>RAM</li><li>Lenovo</li><li>Whirlpool</li><li>KitchenAid</li><li>Oreo</li><li>Doritos</li><li>Dove</li><li>Cheez-It</li><li>Froot Loops</li><li>Rivian</li><li>Planet Fitness</li><li>Roomba</li><li>Target</li><li>Planetshakers</li>
+        </ul>
+        <ul class="marquee__track" aria-hidden="true">
+          <li>Jeep</li><li>Dodge</li><li>RAM</li><li>Lenovo</li><li>Whirlpool</li><li>KitchenAid</li><li>Oreo</li><li>Doritos</li><li>Dove</li><li>Cheez-It</li><li>Froot Loops</li><li>Rivian</li><li>Planet Fitness</li><li>Roomba</li><li>Target</li><li>Planetshakers</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ WHAT I DO ============ -->
+    <section class="section" id="about" data-section>
+      <div class="container split">
+        <div class="split__intro reveal">
+          <p class="eyebrow eyebrow--line">What I do</p>
+          <h2 class="display">Crafting digital <span class="grad">experiences</span></h2>
+          <p class="muted">
+            From concept to deployment, I build high-performance experiences where engineering,
+            motion and art direction work as one system &mdash; and I lead the teams that ship them.
+          </p>
+          <a class="btn btn--outline magnetic" href="#experience">More about me <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="cards cards--4">
+          <article class="card tilt reveal" style="--acc:#7b6cff;--d:0s">
+            <span class="card__icon" aria-hidden="true">&lt;/&gt;</span>
+            <h3>Creative Engineering</h3>
+            <p>Modular JavaScript (ES6+), HTML5 and CSS/SASS architectures built for speed, accessibility and scale.</p>
+            <span class="card__arrow" aria-hidden="true">&rarr;</span>
+          </article>
+          <article class="card tilt reveal" style="--acc:#4db8ff;--d:.08s">
+            <span class="card__icon" aria-hidden="true">&#9889;</span>
+            <h3>DCO &amp; AdTech</h3>
+            <p>Dynamic creative with JSON, XML and Sheets feeds across Google Studio, CM360 and Flashtalking.</p>
+            <span class="card__arrow" aria-hidden="true">&rarr;</span>
+          </article>
+          <article class="card tilt reveal" style="--acc:#ffb347;--d:.16s">
+            <span class="card__icon" aria-hidden="true">&#9654;</span>
+            <h3>Motion &amp; Video</h3>
+            <p>Motion design, editing and color grading in After Effects, Premiere and DaVinci Resolve.</p>
+            <span class="card__arrow" aria-hidden="true">&rarr;</span>
+          </article>
+          <article class="card tilt reveal" style="--acc:#ff5fa8;--d:.24s">
+            <span class="card__icon" aria-hidden="true">&#9670;</span>
+            <h3>3D &amp; AI Workflows</h3>
+            <p>Blender and Cinema 4D, plus generative AI and AI-assisted engineering (Claude Code, MCP).</p>
+            <span class="card__arrow" aria-hidden="true">&rarr;</span>
+          </article>
         </div>
       </div>
-      <figure class="hero__art reveal">
-        <img class="art" src="svg/astraunat_index.svg" alt="Illustration of an astronaut floating in space" width="400" height="413" fetchpriority="high">
-      </figure>
+    </section>
+
+    <!-- ============ FEATURED WORK ============ -->
+    <section class="section" id="work" data-section>
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow eyebrow--line reveal">Featured projects</p>
+          <div class="filters reveal" role="group" aria-label="Filter projects">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" type="button" data-filter="code" aria-pressed="false">Code &amp; DCO</button>
+            <button class="filter" type="button" data-filter="motion" aria-pressed="false">Motion &amp; Video</button>
+            <button class="filter" type="button" data-filter="3d" aria-pressed="false">3D</button>
+          </div>
+        </div>
+
+        <ul class="projects">
+          <!-- Stellantis -->
+          <li class="project tilt reveal" data-category="code" style="--d:0s">
+            <div class="project__media"><img src="assets/img/case-stellantis.webp" alt="Dynamic HTML5 ad units for Jeep, Dodge and RAM" width="1011" height="716" loading="lazy" decoding="async"></div>
+            <div class="project__body">
+              <h3>Stellantis DCO Campaigns</h3>
+              <p>Location-based dynamic HTML5 ad units for Jeep, Dodge and RAM, driven by feeds and geolocation rules.</p>
+              <ul class="chips"><li>JavaScript</li><li>Google Studio</li><li>JSON</li></ul>
+              <button class="project__btn" type="button" aria-haspopup="dialog">View case study <span aria-hidden="true">&rarr;</span></button>
+            </div>
+            <div class="case" hidden>
+              <dl class="case__meta"><div><dt>Role</dt><dd>Lead Creative Engineer</dd></div><div><dt>Tools</dt><dd>VS Code, HTML, CSS, JS, Claude Code, Google Studio</dd></div></dl>
+              <h4>Overview</h4><p>A set of dynamic HTML5 ad units for Stellantis campaigns. The foundation was location-based campaigns, national or regional, featuring high-end concepts in Google Studio by integrating various feeds and databases.</p>
+              <h4>Process</h4>
+              <ul><li>Units built from scratch with HTML/CSS, JavaScript and JSON.</li><li>Integration of feeds, JSON objects and dynamic images.</li><li>JavaScript logic to fetch JSON objects and render them as offers.</li><li>Advanced Google Studio dynamic profiles with custom data transformation rules and location rules (DMAs, ZIP codes) to automate regional vehicle variants.</li></ul>
+              <h4>Outcome</h4><p>Multi-brand campaigns launched across the American region, targeted via geolocation using Google Studio rules based on DMAs, ZIP codes and business centers.</p>
+            </div>
+          </li>
+
+          <!-- Whirlpool -->
+          <li class="project tilt reveal" data-category="code" style="--d:.08s">
+            <div class="project__media"><img src="assets/img/case-whirlpool.webp" alt="Dynamic HTML5 ad units for Whirlpool brands" width="1011" height="716" loading="lazy" decoding="async"></div>
+            <div class="project__body">
+              <h3>Whirlpool Dynamic Units</h3>
+              <p>Tailored HTML5 creatives by user location and product availability, fed live from Google Sheets.</p>
+              <ul class="chips"><li>JavaScript</li><li>GSAP</li><li>Google Studio</li></ul>
+              <button class="project__btn" type="button" aria-haspopup="dialog">View case study <span aria-hidden="true">&rarr;</span></button>
+            </div>
+            <div class="case" hidden>
+              <dl class="case__meta"><div><dt>Role</dt><dd>Principal Engineer / Developer</dd></div><div><dt>Tools</dt><dd>VS Code, HTML, CSS, JS, GSAP/Greensock, Google Studio</dd></div></dl>
+              <h4>Overview</h4><p>A set of dynamic HTML5 ad units for Whirlpool product campaigns. The goal was to deliver tailored creatives based on user location and product availability using Google Studio&rsquo;s dynamic feed integration.</p>
+              <h4>Process</h4>
+              <ul><li>Designed and animated ad units with pure JavaScript/HTML.</li><li>Integrated Google Sheets feeds into Google Studio to deliver real-time content variations (product images, descriptions, pricing).</li><li>Custom JavaScript for dynamic rendering, fallback behaviors and asset preloading.</li></ul>
+              <h4>Outcome</h4><p>Launched a multi-unit campaign across regional markets with localized content, increasing engagement and click-through rate by 22% compared to static creatives.</p>
+            </div>
+          </li>
+
+          <!-- Lenovo -->
+          <li class="project tilt reveal" data-category="motion" style="--d:.16s">
+            <div class="project__media"><img src="assets/img/case-lenovo.webp" alt="Frame from the Lenovo promo video" width="1200" height="668" loading="lazy" decoding="async"></div>
+            <div class="project__body">
+              <h3>Lenovo Product Promo</h3>
+              <p>A 30-second commercial with dynamic transitions, clear branding and visual storytelling.</p>
+              <ul class="chips"><li>Premiere Pro</li><li>After Effects</li><li>Color grading</li></ul>
+              <button class="project__btn" type="button" aria-haspopup="dialog">View case study <span aria-hidden="true">&rarr;</span></button>
+            </div>
+            <div class="case" hidden>
+              <dl class="case__meta"><div><dt>Role</dt><dd>Video Editor &amp; Motion Designer</dd></div><div><dt>Tools</dt><dd>Adobe Premiere Pro, After Effects</dd></div></dl>
+              <h4>Overview</h4><p>A product promo video for Lenovo focused on dynamic transitions, clear branding and visual storytelling.</p>
+              <h4>Process</h4>
+              <ul><li>Synced visual elements with voice-over and soundtrack.</li><li>Integrated motion graphics to highlight product features.</li><li>Used color grading to achieve a cinematic look.</li></ul>
+              <h4>Outcome</h4><p>Delivered a 30-second commercial used for social media ads and YouTube pre-rolls. The project strengthened my ability to tell compelling stories within tight time constraints using sleek motion design.</p>
+            </div>
+          </li>
+
+          <!-- Oreo -->
+          <li class="project tilt reveal" data-category="3d" style="--d:0s">
+            <div class="project__media"><img src="assets/img/case-oreo.webp" alt="3D Oreo cookies floating over a blue background" width="841" height="700" loading="lazy" decoding="async"></div>
+            <div class="project__body">
+              <h3>Oreo 3D Visualization</h3>
+              <p>Hyper-realistic hard-surface modeling, procedural texturing and studio lighting for dynamic media.</p>
+              <ul class="chips"><li>Blender</li><li>Cinema 4D</li><li>Substance Painter</li></ul>
+              <button class="project__btn" type="button" aria-haspopup="dialog">View case study <span aria-hidden="true">&rarr;</span></button>
+            </div>
+            <div class="case" hidden>
+              <dl class="case__meta"><div><dt>Role</dt><dd>3D Modeler &amp; Animator</dd></div><div><dt>Tools</dt><dd>Blender, Cinema 4D, Substance Painter</dd></div></dl>
+              <h4>Overview</h4><p>A 3D product visualization project centered on detailed hard-surface modeling, procedural texturing and studio lighting setup to bring a hyper-realistic Oreo asset to life for dynamic media.</p>
+              <h4>Process</h4>
+              <ul><li>Created concept sketches and basic blockouts.</li><li>Used Blender for organic shapes and hard-surface modeling.</li><li>Applied procedural textures and lighting setups.</li></ul>
+              <h4>Outcome</h4><p>The final asset achieved a polished, studio-quality look with crisp displacement and lighting, fully prepared for multi-platform motion design and digital advertising.</p>
+            </div>
+          </li>
+
+          <!-- Platform AE -->
+          <li class="project tilt reveal" data-category="motion" style="--d:.08s">
+            <div class="project__media"><img src="assets/img/case-platform-ae.webp" alt="Space-themed vector animation frames for the Platform AE campaign" width="1200" height="672" loading="lazy" decoding="async"></div>
+            <div class="project__body">
+              <h3>Platform AE Campaign</h3>
+              <p>A high-energy animated campaign promoting an After Effects online course.</p>
+              <ul class="chips"><li>After Effects</li><li>Illustrator</li><li>Audition</li></ul>
+              <button class="project__btn" type="button" aria-haspopup="dialog">View case study <span aria-hidden="true">&rarr;</span></button>
+            </div>
+            <div class="case" hidden>
+              <dl class="case__meta"><div><dt>Role</dt><dd>Motion Designer / Editor / Audio Designer</dd></div><div><dt>Tools</dt><dd>Adobe After Effects, Illustrator, Premiere Pro, Audition</dd></div></dl>
+              <h4>Overview</h4><p>This project aimed to promote a new After Effects online course through a high-energy animated video campaign. The content needed to resonate with aspiring motion designers and clearly demonstrate the creative possibilities of the software.</p>
+              <h4>Process</h4>
+              <ul><li>Designed bold, space-themed vector assets in Illustrator.</li><li>Brought illustrations to life with dynamic animation in After Effects, with smooth transitions, motion paths and timing finesse.</li><li>Edited the final composition in Premiere Pro and optimized pacing for various social media formats.</li><li>Enhanced the audio with sound design and mix using Adobe Audition.</li></ul>
+              <h4>Outcome</h4><p>The video was published across social channels and boosted enrollment rates by over 30% in the first month. It stood out for its bold visuals, clean vector motion and polished sound design.</p>
+            </div>
+          </li>
+
+          <!-- Motion Hack -->
+          <li class="project project--brand tilt reveal" data-category="motion" style="--d:.16s">
+            <div class="project__body project__body--center">
+              <p class="eyebrow">My own project</p>
+              <h3 class="display display--sm">Motion<span class="grad">Hack</span></h3>
+              <p>My After Effects training brand &mdash; the motion-design craft I use every day, taught step by step.</p>
+              <a class="btn btn--outline btn--sm magnetic" href="https://motionhack.digital" target="_blank" rel="noopener noreferrer">motionhack.digital <span aria-hidden="true">&nearr;</span></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SHOWREEL BAND ============ -->
+    <section class="reel" aria-label="Showreel">
+      <img class="reel__bg" src="assets/img/setup.webp" alt="" width="1400" height="932" loading="lazy" decoding="async" data-parallax="0.12">
+      <div class="reel__inner container reveal">
+        <p class="eyebrow eyebrow--center">Motion Graphics Portfolio Reel 2025</p>
+        <h2 class="display display--lg">See it in <span class="grad">motion</span></h2>
+        <button class="reel__play magnetic" type="button" data-open-reel aria-label="Play showreel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ MOTION & VISUAL LAB ============ -->
+    <section class="section" id="lab" data-section>
+      <div class="container">
+        <div class="section__head section__head--col">
+          <p class="eyebrow eyebrow--line reveal">Motion, 3D &amp; visual projects</p>
+          <h2 class="display reveal">Projects in <span class="grad">motion &amp; 3D</span></h2>
+        </div>
+
+        <ul class="bento">
+          <li class="tile tile--2x2 reveal"><button type="button" class="tile__btn" aria-label="Open: Rigged 3D bot">
+            <video muted loop playsinline preload="none" poster="assets/img/poster-bot-3d.webp"><source src="assets/video/bot-3d.mp4" type="video/mp4"></video>
+            <span class="tile__cap"><b>Rigged 3D Bot</b><i>3D &middot; Animation</i></span></button></li>
+          <li class="tile reveal"><button type="button" class="tile__btn" aria-label="Open: Hard-surface helmet">
+            <img src="assets/img/poly-01.webp" alt="3D render of a glossy helmet with an orange light line" width="1200" height="674" loading="lazy" decoding="async">
+            <span class="tile__cap"><b>Hard-surface helmet</b><i>3D</i></span></button></li>
+          <li class="tile reveal"><button type="button" class="tile__btn" aria-label="Open: Low-poly boat">
+            <img src="assets/img/poly-02.webp" alt="Low-poly 3D render of a small boat on water" width="1200" height="674" loading="lazy" decoding="async">
+            <span class="tile__cap"><b>Low-poly boat</b><i>3D</i></span></button></li>
+          <li class="tile tile--1x2 reveal"><button type="button" class="tile__btn" aria-label="Open: Doritos motion">
+            <video muted loop playsinline preload="none" poster="assets/img/poster-doritos.webp"><source src="assets/video/doritos.mp4" type="video/mp4"></video>
+            <span class="tile__cap"><b>Doritos</b><i>Motion</i></span></button></li>
+          <li class="tile tile--2x1 reveal"><button type="button" class="tile__btn" aria-label="Open: Isometric sci-fi scene">
+            <img src="assets/img/poly-03.webp" alt="Isometric 3D sci-fi base render" width="1200" height="674" loading="lazy" decoding="async">
+            <span class="tile__cap"><b>Isometric sci-fi scene</b><i>3D</i></span></button></li>
+          <li class="tile tile--1x2 reveal"><button type="button" class="tile__btn" aria-label="Open: Rivian R1T story">
+            <video muted loop playsinline preload="none" poster="assets/img/poster-rivian-r1t.webp"><source src="assets/video/rivian-r1t.mp4" type="video/mp4"></video>
+            <span class="tile__cap"><b>Rivian R1T</b><i>Story &amp; in-feed</i></span></button></li>
+          <li class="tile reveal"><button type="button" class="tile__btn" aria-label="Open: UI motion exploration">
+            <img src="assets/img/motion-ui-2.webp" alt="UI motion exploration on a purple gradient" width="1000" height="867" loading="lazy" decoding="async">
+            <span class="tile__cap"><b>UI motion exploration</b><i>Motion</i></span></button></li>
+          <li class="tile tile--1x2 reveal"><button type="button" class="tile__btn" aria-label="Open: Planetshakers Miami Tour">
+            <img src="assets/img/planetshakers.webp" alt="Planetshakers Miami Tour event poster" width="625" height="1091" loading="lazy" decoding="async">
+            <span class="tile__cap"><b>Planetshakers &middot; Miami Tour</b><i>Motion</i></span></button></li>
+          <li class="tile tile--2x1 reveal"><button type="button" class="tile__btn" aria-label="Open: After Game">
+            <video muted loop playsinline preload="none" poster="assets/img/poster-after-game.webp"><source src="assets/video/after-game.mp4" type="video/mp4"></video>
+            <span class="tile__cap"><b>After Game</b><i>Motion</i></span></button></li>
+          <li class="tile reveal"><button type="button" class="tile__btn" aria-label="Open: iPhone 15 banner">
+            <img src="assets/img/iphone15.webp" alt="iPhone 15 animated banner frame" width="1000" height="552" loading="lazy" decoding="async">
+            <span class="tile__cap"><b>iPhone 15 banner</b><i>Ad</i></span></button></li>
+          <li class="tile tile--2x1 reveal"><button type="button" class="tile__btn" aria-label="Open: Froot Loops ad units">
+            <img src="assets/img/froot-loops.webp" alt="Froot Loops HTML5 ad units in several sizes" width="1000" height="667" loading="lazy" decoding="async">
+            <span class="tile__cap"><b>Froot Loops &middot; ad units</b><i>Dynamic HTML5</i></span></button></li>
+          <li class="tile reveal"><button type="button" class="tile__btn" aria-label="Open: Product reveal">
+            <img src="assets/img/recap.webp" alt="Product reveal frame with gold lines on a dark stage" width="884" height="1075" loading="lazy" decoding="async">
+            <span class="tile__cap"><b>Product reveal</b><i>Motion</i></span></button></li>
+          <li class="tile reveal"><button type="button" class="tile__btn" aria-label="Open: Low-poly render">
+            <img src="assets/img/poly-04.webp" alt="Low-poly 3D render" width="1200" height="665" loading="lazy" decoding="async">
+            <span class="tile__cap"><b>Low-poly render</b><i>3D</i></span></button></li>
+          <li class="tile tile--2x1 tile--dove reveal"><button type="button" class="tile__btn" aria-label="Open: Dove">
+            <img src="assets/img/dove.webp" alt="Dove soap bar with the text Indulge your senses" width="474" height="846" loading="lazy" decoding="async">
+            <span class="tile__cap"><b>Dove &middot; Indulge your senses</b><i>Social</i></span></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section" id="process" data-section>
+      <div class="container">
+        <p class="eyebrow eyebrow--line reveal">My process</p>
+        <ol class="process">
+          <li class="step reveal" style="--d:0s">
+            <span class="step__num">01</span>
+            <h3>Discover</h3>
+            <p>Understand goals, brand books, feeds and constraints before a single line is written.</p>
+          </li>
+          <li class="step reveal" style="--d:.1s">
+            <span class="step__num">02</span>
+            <h3>Design</h3>
+            <p>Storyboards, motion studies and component systems that respect the brand.</p>
+          </li>
+          <li class="step reveal" style="--d:.2s">
+            <span class="step__num">03</span>
+            <h3>Develop</h3>
+            <p>Clean, modular code with strict bundle, load-time and accessibility budgets.</p>
+          </li>
+          <li class="step reveal" style="--d:.3s">
+            <span class="step__num">04</span>
+            <h3>Deliver</h3>
+            <p>Multi-market QA, automated previews and a high-quality product, on schedule.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills" data-section>
+      <div class="container">
+        <p class="eyebrow eyebrow--line reveal">Core skills and platforms</p>
+        <ul class="stack">
+          <li class="reveal"><img src="assets/logos/js_logo.svg" alt="" width="40" height="40" loading="lazy"><span>JavaScript</span></li>
+          <li class="reveal"><img src="assets/logos/gsap-greensock.svg" alt="" width="40" height="40" loading="lazy"><span>GSAP</span></li>
+          <li class="reveal"><img src="assets/logos/html5_logo.svg" alt="" width="40" height="40" loading="lazy"><span>HTML5</span></li>
+          <li class="reveal"><img src="assets/logos/css_logo.svg" alt="" width="40" height="40" loading="lazy"><span>CSS3</span></li>
+          <li class="reveal"><img src="assets/logos/sass_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Sass</span></li>
+          <li class="reveal"><img src="assets/logos/tailwind-logo.svg" alt="" width="40" height="40" loading="lazy"><span>Tailwind CSS</span></li>
+          <li class="reveal"><img class="wide" src="assets/logos/doubleclick-light.svg" alt="" width="92" height="40" loading="lazy"><span>Google Studio</span></li>
+          <li class="reveal"><img src="assets/logos/claude-code.svg" alt="" width="40" height="40" loading="lazy"><span>Claude Code</span></li>
+          <li class="reveal"><img src="assets/logos/ae_logo.svg" alt="" width="40" height="40" loading="lazy"><span>After Effects</span></li>
+          <li class="reveal"><img src="assets/logos/pr_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Premiere Pro</span></li>
+          <li class="reveal"><img src="assets/logos/davinci-logo.png" alt="" width="40" height="40" loading="lazy"><span>DaVinci Resolve</span></li>
+          <li class="reveal"><img src="assets/logos/blender.svg" alt="" width="40" height="40" loading="lazy"><span>Blender</span></li>
+          <li class="reveal"><img src="assets/logos/ps_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Photoshop</span></li>
+          <li class="reveal"><img src="assets/logos/ai_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Illustrator</span></li>
+          <li class="reveal"><img src="assets/logos/fi_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Figma</span></li>
+          <li class="reveal"><img src="assets/logos/adobefirefly-color.png" alt="" width="40" height="40" loading="lazy"><span>Adobe Firefly</span></li>
+        </ul>
+        <ul class="chips chips--wide reveal" aria-label="Also">
+          <li>Node.js</li><li>Webpack</li><li>Yarn</li><li>Git / GitLab</li><li>Firebase</li><li>CM360</li><li>Flashtalking</li><li>REST &middot; JSON &middot; XML</li><li>WCAG</li><li>MCP</li><li>Cinema 4D</li><li>Runway</li><li>Midjourney</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience" data-section>
+      <div class="container exp">
+        <div class="exp__photo reveal">
+          <img src="assets/img/about-square.webp" alt="Alejandro Naranjo smiling at his motion design studio" width="768" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="exp__text">
+          <p class="eyebrow eyebrow--line reveal">Who I am</p>
+          <h2 class="display reveal">Technical lead, <span class="grad">hands on</span></h2>
+          <p class="muted reveal">
+            Lead Creative Engineer with 15+ years architecting scalable web applications, modular
+            front-end frameworks and automated data-feed pipelines for global enterprise brands.
+            I mentor developers and motion artists, enforce code quality and accessibility, and use
+            AI-assisted workflows (Claude Code, Cursor, Copilot, MCP) to ship faster with fewer regressions.
+          </p>
+
+          <ol class="timeline">
+            <li class="reveal">
+              <time>Oct 2015 &ndash; Present</time>
+              <h3>Lead Creative Engineer &middot; Motion Technologist</h3>
+              <p class="role">Publicis Groupe (Razorfish)</p>
+              <p>Front-end architecture, DCO and data-feed engineering, interactive animation with GSAP, and motion design for major automotive and enterprise brands. Leading multi-account teams.</p>
+            </li>
+            <li class="reveal">
+              <time>Jul 2011 &ndash; Oct 2015</time>
+              <h3>Senior Front-End / Creative Developer &amp; Motion Designer</h3>
+              <p class="role">Prodigious Latin America</p>
+              <p>Responsive, interactive HTML5 experiences and 2D/3D motion graphics for US enterprise clients.</p>
+            </li>
+            <li class="reveal">
+              <time>Apr 2011 &ndash; Jul 2011</time>
+              <h3>Front-End UI Developer &middot; Motion Animator</h3>
+              <p class="role">AdvanceMe, Inc.</p>
+              <p>Interactive interfaces and animated UI built from client briefs and wireframes.</p>
+            </li>
+          </ol>
+
+          <ul class="edu reveal">
+            <li><b>Front-End Developer</b> &middot; CoderHouse / Udemy <span>2022&ndash;2023</span></li>
+            <li><b>Tech Degree, Web Developer Programming</b> &middot; CyberU <span>2014&ndash;2015</span></li>
+            <li><b>Bachelor&rsquo;s Degree in Advertising</b> &middot; Universidad Latina de Costa Rica <span>1999&ndash;2003</span></li>
+            <li><b>3D Modeling &amp; Animation (Blender)</b> &middot; Specialized training</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" data-section>
+      <div class="container contact__grid">
+        <div class="contact__intro reveal">
+          <p class="eyebrow eyebrow--line">Get in touch</p>
+          <h2 class="display display--lg">Let&rsquo;s build <span class="grad">something great</span> together.</h2>
+          <p class="muted">Have a project in mind, or just want to say hello? I&rsquo;m always open to discussing new ideas and opportunities.</p>
+          <ul class="links">
+            <li><a href="https://www.linkedin.com/in/alenaranjo/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">&nearr;</span></a></li>
+            <li><a href="https://wa.me/50686215791" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">&nearr;</span></a></li>
+            <li><a href="https://www.instagram.com/orange.ale/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">&nearr;</span></a></li>
+            <li><a href="https://www.facebook.com/orangeanc/" target="_blank" rel="noopener noreferrer">Facebook <span aria-hidden="true">&nearr;</span></a></li>
+          </ul>
+        </div>
+
+        <div class="panel reveal">
+          <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="ac641652-7cdc-41c0-9b51-59280d2e8773">
+            <input type="hidden" name="subject" value="Nuevo contacto desde el portfolio de Alejandro Naranjo">
+            <input type="hidden" name="from_name" value="Portfolio Alejandro Naranjo Web">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            </div>
+            <fieldset class="fieldset">
+              <legend>I&rsquo;m interested in</legend>
+              <div class="pills">
+                <label class="pill"><input type="radio" name="interest" value="Development"><span>Development</span></label>
+                <label class="pill"><input type="radio" name="interest" value="Motion"><span>Motion</span></label>
+                <label class="pill"><input type="radio" name="interest" value="3D"><span>3D</span></label>
+                <label class="pill"><input type="radio" name="interest" value="Something else"><span>Something else</span></label>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+            </div>
+            <div class="hp" aria-hidden="true"><label>Leave empty <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
+            <button class="btn btn--light magnetic" type="submit">Send message <span aria-hidden="true">&rarr;</span></button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
     </section>
   </main>
 
+  <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
-    <div class="social">
-      <a href="https://www.facebook.com/orangeanc/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="svg/fb.svg" alt="" width="35" height="35"></a>
-      <a href="https://www.linkedin.com/in/alenaranjo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="svg/in.svg" alt="" width="35" height="35"></a>
-      <a href="https://wa.me/50686215791" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><img src="svg/wp.svg" alt="" width="35" height="35"></a>
-      <a href="https://www.instagram.com/orange.ale/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="svg/ig.svg" alt="" width="35" height="35"></a>
+    <div class="container footer__inner">
+      <a class="brand" href="#home" aria-label="Back to top"><img src="assets/logos/logo-an.png" alt="" width="64" height="42"></a>
+      <nav aria-label="Footer" class="footer__nav">
+        <a href="#about">About</a><a href="#work">Work</a><a href="#lab">Lab</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+      <p>&copy;<span data-year>2026</span> Alejandro Naranjo &middot; All rights reserved. Brand names belong to their owners.</p>
     </div>
-    <nav class="footer__nav" aria-label="Footer">
-      <a href="index.html">Home</a>
-      <a href="pages/about_us.html">About us</a>
-      <a href="pages/services.html">Services</a>
-      <a href="pages/contact_us.html">Contact us</a>
-      <a href="pages/projects.html">Projects</a>
-    </nav>
-    <p>&copy;<span data-year>2026</span> Ale Naranjo | All Rights Reserved</p>
   </footer>
+
+  <!-- ============ DIALOGS ============ -->
+  <dialog id="case-modal" class="modal" aria-labelledby="case-title">
+    <button class="modal__close" type="button" data-close aria-label="Close">&times;</button>
+    <img class="modal__img" alt="" width="1000" height="640">
+    <div class="modal__body">
+      <p class="eyebrow">Case study</p>
+      <h3 id="case-title" class="display display--sm"></h3>
+      <div class="modal__content"></div>
+    </div>
+  </dialog>
+
+  <dialog id="reel-modal" class="modal modal--video" aria-label="Showreel">
+    <button class="modal__close" type="button" data-close aria-label="Close">&times;</button>
+    <div class="video-frame"><iframe title="Showreel" data-src="https://player.vimeo.com/video/1017688778?autoplay=1&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+    <p class="modal__note"><a href="https://vimeo.com/1017688778" target="_blank" rel="noopener noreferrer">Open on Vimeo <span aria-hidden="true">&nearr;</span></a></p>
+  </dialog>
+
+  <dialog id="lab-modal" class="modal modal--lab" aria-label="Preview">
+    <button class="modal__close" type="button" data-close aria-label="Close">&times;</button>
+    <div class="lab-media"></div>
+    <p class="lab-caption"></p>
+  </dialog>
 </body>
 </html>
