@@ -237,12 +237,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media (min-width:1000px){.exp{grid-template-columns:.9fr 1.1fr;gap:4rem}.exp__photo{position:sticky;top:calc(var(--header-h) + 1.5rem)}}
 .timeline{position:relative;display:grid;gap:1.6rem;padding-left:1.6rem;margin-top:.6rem}
 .timeline::before{content:"";position:absolute;left:4px;top:6px;bottom:6px;width:1px;background:linear-gradient(var(--violet),var(--blue),transparent)}
-.timeline li{position:relative}
-.timeline li::before{content:"";position:absolute;left:-1.6rem;top:.45rem;width:9px;height:9px;border-radius:50%;background:var(--violet);box-shadow:0 0 14px var(--violet)}
+.timeline > li{position:relative}
+.timeline > li::before{content:"";position:absolute;left:-1.6rem;top:.45rem;width:9px;height:9px;border-radius:50%;background:var(--violet);box-shadow:0 0 14px var(--violet)}
 .timeline time{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
 .timeline h3{font:600 1.05rem/1.35 var(--font);margin:.2rem 0}
 .timeline .role{color:#fff;font-size:.9rem;opacity:.8}
 .timeline p:last-child{color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.timeline .bullets{display:grid;gap:.45rem;margin-top:.7rem;padding-left:1.1rem;list-style:disc;color:var(--muted);font-size:.88rem}
+.timeline .bullets b{color:#fff;font-weight:600}
 .edu{display:grid;gap:.5rem;margin-top:.6rem;padding-top:1.4rem;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
 .edu b{color:#fff;font-weight:600}
 .edu span{color:var(--blue);margin-left:.3rem}
