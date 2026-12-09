@@ -99,21 +99,17 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .hero__cta{display:flex;flex-wrap:wrap;gap:.9rem}
 .js .hero__eyebrow,.js .hero__lead,.js .hero__cta{opacity:0;animation:fade 1s var(--ease) .9s forwards}
 @keyframes fade{to{opacity:1}}
-.hero__art{position:relative;order:-1;width:min(86vw,520px);margin-inline:auto}
-.hero__photo{width:100%;height:auto;border-radius:28px;position:relative;z-index:2;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent);
+.hero__art{position:relative;order:-1;width:min(86vw,520px);margin-inline:auto;container-type:inline-size}
+.hero__photo{width:107%;margin-inline:-3.5%;height:auto;border-radius:28px;position:relative;z-index:2;-webkit-mask-image:radial-gradient(closest-side,#000 60%,transparent 100%);mask-image:radial-gradient(closest-side,#000 60%,transparent 100%);
   filter:drop-shadow(0 20px 60px rgba(123,108,255,.35));will-change:transform;transition:transform .2s linear}
 .orbit{position:absolute;inset:6%;border-radius:50%;border:1px dashed rgba(154,123,255,.35);animation:spin 28s linear infinite;z-index:1}
 .orbit--2{inset:-4%;border-color:rgba(77,184,255,.25);animation-duration:44s;animation-direction:reverse}
 .planet{position:absolute;top:-7px;left:50%;width:14px;height:14px;border-radius:50%;background:var(--violet);box-shadow:0 0 18px 4px var(--violet)}
 .planet--b{background:var(--blue);box-shadow:0 0 18px 4px var(--blue);top:auto;bottom:-7px}
 @keyframes spin{to{transform:rotate(360deg)}}
-.hero__tags{display:none}
 @media (min-width:980px){
   .hero__inner{grid-template-columns:1.1fr .9fr}
   .hero__art{order:0;width:100%}
-  .hero__tags{display:flex;flex-direction:column;gap:1.4rem;position:absolute;right:0;top:50%;transform:translateY(-50%);font:600 .72rem/1 var(--font);letter-spacing:.3em;text-transform:uppercase;color:var(--muted);writing-mode:vertical-rl}
-  .hero__tags li{display:flex;align-items:center;gap:.8rem}
-  .hero__tags li::before{content:"";width:1px;height:26px;background:var(--line)}
 }
 
 /* stats */
@@ -324,3 +320,29 @@ body:has(dialog[open]){overflow:hidden}
   .js .hero__eyebrow,.js .hero__lead,.js .hero__cta{opacity:1}
   .marquee__track{animation:none}
 }
+
+/* experience accordion */
+.job{display:flex;width:100%;align-items:flex-start;justify-content:space-between;gap:1rem;text-align:left;padding:.2rem 0;border-radius:10px}
+.job__head{display:block}
+.job time{display:block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.job h3{font:600 1.05rem/1.35 var(--font);margin:.2rem 0;transition:color .25s}
+.job:hover h3{color:var(--blue)}
+.job .role{color:#fff;font-size:.9rem;opacity:.8}
+.job__chev{flex:none;width:34px;height:34px;margin-top:.3rem;border:1px solid var(--line);border-radius:50%;position:relative;transition:background .25s,border-color .25s,transform .35s var(--ease)}
+.job__chev::before{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:translate(-50%,-70%) rotate(45deg)}
+.job:hover .job__chev{border-color:var(--violet);background:rgba(123,108,255,.18)}
+.job[aria-expanded="true"] .job__chev{transform:rotate(180deg);border-color:var(--violet)}
+.job__panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.job__inner{overflow:hidden;min-height:0}
+.job[aria-expanded="true"]+.job__panel{grid-template-rows:1fr}
+.job__inner>:first-child{margin-top:.6rem}
+.job__inner>p{color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){.job__panel{transition:none}}
+
+/* orbiting words around the photo (desktop) */
+.tags-ring{display:none;position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:3;animation:spin 130s linear infinite}
+.tags-ring--in{animation-name:spin-rev}
+@keyframes spin-rev{to{transform:rotate(-360deg)}}
+.tags-ring__t{fill:rgba(238,240,255,.8);font:600 2.2px var(--font);letter-spacing:.9px;text-transform:uppercase;filter:drop-shadow(0 0 1px rgba(123,108,255,.9))}
+@media (min-width:980px){.tags-ring{display:block}}
+@media (prefers-reduced-motion:reduce){.tags-ring{animation:none}}

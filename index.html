@@ -81,11 +81,17 @@
           <div class="orbit orbit--1"><i class="planet planet--a"></i></div>
           <div class="orbit orbit--2"><i class="planet planet--b"></i></div>
           <img class="hero__photo" src="assets/img/hero-portrait.webp" alt="Portrait of Alejandro Naranjo in front of a glowing moon and mountains" width="1024" height="1024" fetchpriority="high" data-depth="14">
+          <svg class="tags-ring" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <defs><path id="orbit-text" d="M50,-4 a54,54 0 1,1 0,108 a54,54 0 1,1 0,-108"/></defs>
+            <text class="tags-ring__t"><textPath href="#orbit-text" startOffset="0%">CODE</textPath></text>
+            <text class="tags-ring__t"><textPath href="#orbit-text" startOffset="50%">CREATE</textPath></text>
+          </svg>
+          <svg class="tags-ring tags-ring--in" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <defs><path id="orbit-text-in" d="M50,6 a44,44 0 1,1 0,88 a44,44 0 1,1 0,-88"/></defs>
+            <text class="tags-ring__t"><textPath href="#orbit-text-in" startOffset="25%">DESIGN</textPath></text>
+            <text class="tags-ring__t"><textPath href="#orbit-text-in" startOffset="75%">EXPLORE</textPath></text>
+          </svg>
         </div>
-
-        <ul class="hero__tags" aria-hidden="true">
-          <li>Code</li><li>Design</li><li>Create</li><li>Explore</li>
-        </ul>
       </div>
 
       <div class="stats container">
@@ -385,7 +391,7 @@
           <li class="reveal"><img src="assets/logos/css_logo.svg" alt="" width="40" height="40" loading="lazy"><span>CSS3</span></li>
           <li class="reveal"><img src="assets/logos/sass_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Sass</span></li>
           <li class="reveal"><img src="assets/logos/tailwind-logo.svg" alt="" width="40" height="40" loading="lazy"><span>Tailwind CSS</span></li>
-          <li class="reveal"><img class="wide" src="assets/logos/doubleclick-light.svg" alt="" width="92" height="40" loading="lazy"><span>Google Studio</span></li>
+          <li class="reveal"><img src="assets/logos/doubleclick-original.png" alt="" width="40" height="40" loading="lazy" decoding="async"><span>DoubleClick Studio · DV360</span></li>
           <li class="reveal"><img src="assets/logos/claude-code.svg" alt="" width="40" height="40" loading="lazy"><span>Claude Code</span></li>
           <li class="reveal"><img src="assets/logos/ae_logo.svg" alt="" width="40" height="40" loading="lazy"><span>After Effects</span></li>
           <li class="reveal"><img src="assets/logos/pr_logo.svg" alt="" width="40" height="40" loading="lazy"><span>Premiere Pro</span></li>
@@ -421,11 +427,17 @@
           </p>
 
           <ol class="timeline">
-            <li class="reveal">
-              <time>Oct 2015 &ndash; Present</time>
-              <h3>Lead Creative Engineer &middot; Creative Engineering Director</h3>
-              <p class="role">Publicis Groupe (Razorfish) &middot; multi-account leadership scope</p>
-              <ul class="bullets">
+  <li class="reveal">
+              <button class="job" type="button" aria-expanded="false" aria-controls="job-0" id="job-btn-0">
+                <span class="job__head">
+                  <time>Oct 2015 &ndash; Present</time>
+                  <h3>Lead Creative Engineer &middot; Creative Engineering Director</h3>
+                  <p class="role">Publicis Groupe (Razorfish) &middot; multi-account leadership scope</p>
+                </span>
+                <span class="job__chev" aria-hidden="true"></span>
+              </button>
+              <div class="job__panel" id="job-0" role="region" aria-labelledby="job-btn-0"><div class="job__inner">
+                <ul class="bullets">
                 <li><b>Design systems &amp; brand governance:</b> scalable front-end architectures and reusable components across websites, emails, social and in-platform formats, aligned with Creative Directors on brand-book fidelity.</li>
                 <li><b>Leadership &amp; talent:</b> managed and mentored creative engineering leads, managers and front-end developers; led cross-account alignment and built the team pipeline through recruiting, onboarding and training.</li>
                 <li><b>Clients &amp; new business:</b> primary technical voice for executive stakeholders, defending production strategies, managing technical budgets and contributing to pitches.</li>
@@ -433,20 +445,35 @@
                 <li><b>Motion &amp; production:</b> interactive animation with GSAP and motion design for major automotive and enterprise brands.</li>
                 <li><b>Innovation &amp; craft standards:</b> championed WCAG accessibility, security and QA bars; senior escalation point for critical blockers; piloting agentic coding tools, MCP integrations, LLM APIs and CI/CD build pipelines (Node.js, Webpack, GitLab).</li>
               </ul>
+              </div></div>
             </li>
-            <li class="reveal">
-              <time>Jul 2011 &ndash; Oct 2015</time>
-              <h3>Senior Front-End / Creative Developer &amp; Motion Designer</h3>
-              <p class="role">Prodigious Latin America</p>
-              <p>Responsive, interactive HTML5 experiences and 2D/3D motion graphics for US enterprise clients.</p>
+  <li class="reveal">
+              <button class="job" type="button" aria-expanded="false" aria-controls="job-1" id="job-btn-1">
+                <span class="job__head">
+                  <time>Jul 2011 &ndash; Oct 2015</time>
+                  <h3>Senior Front-End / Creative Developer &amp; Motion Designer</h3>
+                  <p class="role">Prodigious Latin America</p>
+                </span>
+                <span class="job__chev" aria-hidden="true"></span>
+              </button>
+              <div class="job__panel" id="job-1" role="region" aria-labelledby="job-btn-1"><div class="job__inner">
+                <p>Responsive, interactive HTML5 experiences and 2D/3D motion graphics for US enterprise clients.</p>
+              </div></div>
             </li>
-            <li class="reveal">
-              <time>Apr 2011 &ndash; Jul 2011</time>
-              <h3>Front-End UI Developer &middot; Motion Animator</h3>
-              <p class="role">AdvanceMe, Inc.</p>
-              <p>Interactive interfaces and animated UI built from client briefs and wireframes.</p>
+  <li class="reveal">
+              <button class="job" type="button" aria-expanded="false" aria-controls="job-2" id="job-btn-2">
+                <span class="job__head">
+                  <time>Apr 2011 &ndash; Jul 2011</time>
+                  <h3>Front-End UI Developer &middot; Motion Animator</h3>
+                  <p class="role">AdvanceMe, Inc.</p>
+                </span>
+                <span class="job__chev" aria-hidden="true"></span>
+              </button>
+              <div class="job__panel" id="job-2" role="region" aria-labelledby="job-btn-2"><div class="job__inner">
+                <p>Interactive interfaces and animated UI built from client briefs and wireframes.</p>
+              </div></div>
             </li>
-          </ol>
+</ol>
 
           <ul class="edu reveal">
             <li><b>Front-End Developer</b> &middot; CoderHouse / Udemy <span>2022&ndash;2023</span></li>

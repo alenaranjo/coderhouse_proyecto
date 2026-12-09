@@ -66,7 +66,7 @@
       for (const s of stars) {
         const a = .35 + .65 * Math.abs(Math.sin(t / 1200 * s.s + s.p));
         ctx.fillStyle = `rgba(200,215,255,${a})`; ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 6.28); ctx.fill();
-        s.y -= s.s * .15; if (s.y < 0) s.y = h;
+        s.y -= s.s * .1528; if (s.y < 0) s.y = h;
       }
       raf = requestAnimationFrame(draw);
     };
@@ -166,6 +166,16 @@
     if (e.isIntersecting && !reduce) { if (v.preload === "none") v.preload = "auto"; v.play().catch(() => {}); } else v.pause();
   }), { threshold: .35 });
   vids.forEach(v => vo.observe(v));
+
+  /* experience accordion */
+  $$(".job").forEach(b => {
+    const panel = document.getElementById(b.getAttribute("aria-controls"));
+    panel.inert = true;
+    b.addEventListener("click", () => {
+      const o = b.getAttribute("aria-expanded") === "true";
+      b.setAttribute("aria-expanded", !o); panel.inert = o;
+    });
+  });
 
   /* contact form (Web3Forms) */
   const form = $("#contact-form"), status = $(".form__status");
