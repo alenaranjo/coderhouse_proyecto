@@ -131,6 +131,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .marquee:hover .marquee__track{animation-play-state:paused}
 .marquee__track li{font:400 clamp(1.4rem,3vw,2rem)/1 var(--font-d);text-transform:uppercase;letter-spacing:.06em;color:rgba(238,240,255,.42);white-space:nowrap;transition:color .3s}
 .marquee__track li:hover{color:#fff}
+.marquee__track img{height:calc(clamp(30px,3.6vw,46px) * var(--k,1));width:auto;max-width:200px;object-fit:contain;filter:brightness(0) invert(1);opacity:.55;transition:opacity .35s,transform .35s var(--ease)}
+.marquee__track li:hover img{opacity:1;transform:scale(1.06)}
+.marquee__track li{display:flex;align-items:center}
+.marquee__track img.keep{filter:none;opacity:.85}
 @keyframes marquee{to{transform:translateX(-100%)}}
 
 /* split + cards */
