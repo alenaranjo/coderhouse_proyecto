@@ -163,19 +163,20 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .projects{display:grid;gap:1.2rem}
 @media (min-width:700px){.projects{grid-template-columns:1fr 1fr}}
 @media (min-width:1040px){.projects{grid-template-columns:repeat(3,1fr)}}
-.project{display:flex;flex-direction:column;--acc:#7b6cff}
+.project{display:flex;flex-direction:column;--acc:#7b6cff;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.012) 50%,rgba(255,255,255,.03))}
 .project[hidden]{display:none}
 .project.is-out{opacity:0;transform:scale(.94)}
 .project__media{aspect-ratio:3/2;overflow:hidden;background:#0c0f24}
 .project__media img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
 .project:hover .project__media img{transform:scale(1.07)}
-.project__body{padding:1.4rem 1.4rem 1.6rem;display:flex;flex-direction:column;gap:.7rem;flex:1}
+.project__body{padding:1.4rem 1.4rem 1.6rem;display:flex;flex-direction:column;gap:.7rem;flex:1;background:radial-gradient(95% 60% at 50% 100%,color-mix(in srgb,var(--acc) 14%,transparent),transparent 72%)}
+.project::after{content:"";position:absolute;inset:0;background:radial-gradient(220px circle at 0 0,color-mix(in srgb,var(--acc) 30%,transparent),transparent 70%),linear-gradient(135deg,transparent 58%,rgba(255,255,255,.02) 70%,rgba(255,255,255,.075) 82%,rgba(255,255,255,.11) 88%,rgba(255,255,255,.04) 100%),linear-gradient(115deg,rgba(255,255,255,.08),transparent 38%);pointer-events:none}
 .project__body h3{font:600 1.2rem/1.3 var(--font)}
 .project__body>p{color:var(--muted);font-size:.92rem}
 .project__body--center{align-items:flex-start;justify-content:center;padding:2rem 1.6rem;background:linear-gradient(150deg,rgba(123,108,255,.2),rgba(77,184,255,.08))}
 .project--brand .display{margin:.2rem 0}
 .project--brand .btn{margin-top:.6rem}
-.project__btn{margin-top:auto;padding-top:.4rem;font-weight:600;font-size:.9rem;color:var(--blue);text-align:left;transition:gap .3s,letter-spacing .3s}
+.project__btn{margin-top:auto;padding-top:.4rem;font-weight:600;font-size:.9rem;color:#fff;text-align:left;transition:gap .3s,letter-spacing .3s}
 .project__btn:hover{letter-spacing:.02em}
 .chips{display:flex;flex-wrap:wrap;gap:.45rem}
 .chips li{padding:.28rem .7rem;border:1px solid var(--line);border-radius:999px;font-size:.74rem;color:var(--muted);background:rgba(255,255,255,.03)}
@@ -340,9 +341,9 @@ body:has(dialog[open]){overflow:hidden}
 @media (prefers-reduced-motion:reduce){.job__panel{transition:none}}
 
 /* orbiting words around the photo (desktop) */
-.tags-ring{display:none;position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:3;animation:spin 130s linear infinite}
+.tags-ring{display:block;position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:3;animation:spin 130s linear infinite}
 .tags-ring--in{animation-name:spin-rev}
 @keyframes spin-rev{to{transform:rotate(-360deg)}}
 .tags-ring__t{fill:rgba(238,240,255,.8);font:600 2.2px var(--font);letter-spacing:.9px;text-transform:uppercase;filter:drop-shadow(0 0 1px rgba(123,108,255,.9))}
-@media (min-width:980px){.tags-ring{display:block}}
+@media (max-width:979px){.tags-ring__t{font-size:2.8px;letter-spacing:.6px}}
 @media (prefers-reduced-motion:reduce){.tags-ring{animation:none}}
