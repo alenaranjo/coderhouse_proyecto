@@ -56,9 +56,9 @@
   if (cv && !reduce) {
     const ctx = cv.getContext("2d"); let w, h, stars = [], raf, vis = true;
     const init = () => {
-      const r = cv.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
+      const r = cv.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, r.width < 760 ? 1 : 2);
       w = cv.width = r.width * dpr; h = cv.height = r.height * dpr;
-      stars = Array.from({ length: Math.round(r.width / 9) }, () => ({ x: Math.random() * w, y: Math.random() * h, r: (Math.random() * 1.4 + .3) * dpr, s: Math.random() * .6 + .1, p: Math.random() * 6.28 }));
+      stars = Array.from({ length: Math.round(r.width / (r.width < 760 ? 22 : 9)) }, () => ({ x: Math.random() * w, y: Math.random() * h, r: (Math.random() * 1.4 + .3) * dpr, s: Math.random() * .6 + .1, p: Math.random() * 6.28 }));
     };
     const draw = t => {
       if (!vis) return;
