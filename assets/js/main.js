@@ -117,7 +117,7 @@
     filters.forEach(f => f.setAttribute("aria-pressed", f === b));
     const k = b.dataset.filter;
     projects.forEach(p => {
-      const show = k === "all" || p.dataset.category === k;
+      const show = k === "all" || p.dataset.category === k || p.dataset.category === "all";
       if (show) { p.hidden = false; requestAnimationFrame(() => p.classList.remove("is-out")); }
       else { p.classList.add("is-out"); setTimeout(() => { if (p.classList.contains("is-out")) p.hidden = true; }, 300); }
     });
